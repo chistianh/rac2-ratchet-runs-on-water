@@ -4,7 +4,7 @@
   "name": "Run on Mud & Water",
   "version": "1.0.0",
   "author": "Christian",
-  "homepage": "https://github.com/chistianh/rac2-ratchet-runs-on-watere",
+  "homepage": "https://github.com/chistianh/rac2-ratchet-runs-on-water",
   "description": "Ratchet runs like a ninja: mash X when he sinks in Oozla's mud or swims, and he sprints across the surface. X+Square jumps out (double jump). Running on water also keeps the shark away. Footstep sounds are optional: drop your own pisada1.wav / agua1.wav into the mod's folder.",
   "license": "GPL-3.0-or-later",
   "api": "1.35",
