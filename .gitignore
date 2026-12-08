@@ -1,0 +1,17 @@
+/build/
+/dist/
+/.sdk/
+__pycache__/
+.DS_Store
+
+# Local only: test logs, backups and my own scripts with paths of this computer.
+/work/
+/versiones/
+/compilar.bat
+/instalar.ps1
+/probar.ps1
+/GUIA_PRUEBA_FASE0.md
+
+# Sounds never go in the repository or the release: footstep sounds are each player's own files.
+*.wav
+*.ogg
